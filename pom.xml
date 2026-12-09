@@ -17,7 +17,7 @@
 
     <properties>
         <!-- Suppress false positive hits in the dependency check plugin -->
-        <suppressionFiles>${user.home}/dependency-check-suppression.xml</suppressionFiles>
+        <suppressionFiles>${maven.multiModuleProjectDirectory}/dependency-check-suppressions.xml</suppressionFiles>
         <spring.version>4.3.12.RELEASE</spring.version>
         <jackson.version>2.17.1</jackson.version>
         <logback.version>1.2.3</logback.version>
@@ -63,7 +63,7 @@
             <plugin>
                 <groupId>org.owasp</groupId>
                 <artifactId>dependency-check-maven</artifactId>
-                <version>6.0.4</version>
+                <version>13.0.0</version>
                 <configuration>
                     <skipSystemScope>true</skipSystemScope>
                 </configuration>
@@ -736,7 +736,7 @@
             <plugin>
                 <groupId>org.owasp</groupId>
                 <artifactId>dependency-check-maven</artifactId>
-                <version>5.3.2</version>
+                <version>13.0.0</version>
                 <configuration>
                     <skipSystemScope>true</skipSystemScope>
                 </configuration>
